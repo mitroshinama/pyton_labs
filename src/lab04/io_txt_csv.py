@@ -9,6 +9,15 @@ def read_text(path: str | Path, encoding: str = "utf-8") -> str:
     """
     return Path(path).read_text(encoding=encoding)
 
+def ensure_parent_dir(path: str | Path) -> None:
+    '''Проверяет наличие родительских папок, если их нет, то создает их
+    Args:
+        path: Путь к файлу в формате строки или Path
+
+    Returns:
+        None
+    '''
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
 
 def write_csv(
     rows: Iterable[Sequence],
