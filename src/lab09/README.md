@@ -17,19 +17,19 @@
 Модуль реализует интерфейс командной строки (CLI) для управления базой данных студентов. Пользователь может добавлять, просматривать, искать, удалять и изменять записи, передавая необходимые параметры при запуске программы.
 
 ## Результаты
-1. add_student
+1. add_student  
 ![](../../images/lab09/1.png)
-2. find_student
+2. find_student  
 ![](../../images/lab09/2.png)
-3. list_students
+3. list_students  
 ![](../../images/lab09/3.png)
-4. remove_student
+4. remove_student  
 ![](../../images/lab09/4.png)
-5. sort по fio
+5. sort по fio  
 ![](../../images/lab09/5.png)
-6. sort по gpa
+6. sort по gpa   
 ![](../../images/lab09/6.png)
-7. update_student
+7. update_student  
 ![](../../images/lab09/7.png)
 ### Итоговый файл
 ![](../../images/lab09/8.png)
