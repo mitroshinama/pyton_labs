@@ -18,7 +18,6 @@ def main():
     parser.add_argument("--db", default="data/lab09/students.csv", help="Путь к базе данных")
 
     subparsers = parser.add_subparsers(dest="command", required=True)
-
     # Добавление студента
     parser_add = subparsers.add_parser("add", help="Добавить студента")
     parser_add.add_argument("--fio", required=True, help="ФИО студента")
@@ -28,11 +27,7 @@ def main():
 
     # Список студентов
     parser_list = subparsers.add_parser("list", help="Вывести список студентов")
-    parser_list.add_argument(
-        "--sort",
-        choices=("fio", "gpa"),
-        help="Сортировка студентов"
-    )
+    parser_list.add_argument("--sort", choices=("fio", "gpa"), help="Сортировка студентов")
 
     # Поиск студента
     parser_find = subparsers.add_parser("find", help="Найти студента по ФИО")

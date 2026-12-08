@@ -115,7 +115,7 @@ def remove_student(path, fio):
     return removed
 
 
-def update_student(path, fio, **fields):
+def update_student(path, fio, **fields): 
     """Изменяет данные студента по ФИО после проверки новых значений."""
     for k in fields:
         if k not in HEADER:
