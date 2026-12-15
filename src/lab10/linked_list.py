@@ -155,7 +155,3 @@ if __name__ == "__main__":
     except ValueError as e:
         print("remove отсутствующего:", e)
 
-    mid = ll_middle(head)
-    print("Средний элемент:", mid.value if mid else None)
-
-    print("Есть ли цикл:", ll_has_cycle(head))
